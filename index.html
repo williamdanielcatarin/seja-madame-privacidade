@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Seja Madame: Monitor e Consulta</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px; color: #1a1a1a; line-height: 1.6; }
+  h1 { color: #012C56; font-size: 24px; border-bottom: 3px solid #C9A227; padding-bottom: 8px; }
+  h2 { color: #012C56; font-size: 18px; margin-top: 28px; }
+  p, li { font-size: 15px; }
+  .meta { color: #666; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Política de Privacidade — Seja Madame: Monitor e Consulta</h1>
+<p class="meta">Última atualização: 10 de dezembro de 2026 · Versão 1.2.0</p>
+
+<p>Esta política explica o que a extensão <strong>“Seja Madame — Monitor e
+Consulta”</strong> faz com dados. A extensão é uma ferramenta de uso interno
+da loja <strong>Seja Madame</strong> (Assis Chateaubriand/PR) para a sua
+própria equipe de atendimento. Ela não é oferecida ao público geral.</p>
+
+<h2>1. O que a extensão faz</h2>
+<ul>
+  <li><strong>Monitor (somente leitura):</strong> mostra, ao lado da lista de
+  conversas do WhatsApp Web, as clientes cuja última mensagem ainda não foi
+  respondida, em ordem de tempo de espera. Usa apenas o nome e o horário que
+  já aparecem na lista de conversas.</li>
+  <li><strong>Consulta:</strong> painel lateral com login por usuário e senha
+  para buscar peças por nome ou referência (preço, tamanhos com estoque,
+  marca, cor) e clientes por nome ou telefone (última compra, preferências,
+  total gasto em 12 meses e condicionais abertos), consultando o sistema da
+  loja (Informezz/Masc) através de um servidor próprio da loja. Um botão
+  copia os dados da peça num texto pronto para a atendente colar na
+  conversa.</li>
+  <li><strong>Guarda de Margem:</strong> no cartão da peça, a administradora
+  vê custo, margem em reais e em percentual, preço mínimo e desconto
+  máximo; um simulador mostra o semáforo do desconto ao vivo. A atendente
+  vê apenas o semáforo, o desconto máximo permitido e o preço mínimo —
+  nunca o custo. Uma aba de relatório (só da administradora) mostra as
+  vendas com margem abaixo do piso e a margem perdida em descontos.</li>
+  <li><strong>Catálogo:</strong> atalho para abrir o catálogo da loja.</li>
+</ul>
+
+<h2>2. O que a extensão NÃO faz</h2>
+<ul>
+  <li>Não envia mensagens sozinha, não dispara mensagens em massa e não
+  automatiza cliques de envio. Quem responde é sempre a atendente.</li>
+  <li>Não lê o conteúdo das mensagens do WhatsApp.</li>
+  <li>Não vende, não compartilha e não transfere dados a terceiros.</li>
+  <li>Não exibe anúncios e não usa os dados para publicidade.</li>
+  <li>Não coleta dados de navegação fora do WhatsApp Web e do servidor
+  próprio da loja.</li>
+</ul>
+
+<h2>3. Quais dados são tratados e onde ficam</h2>
+<ul>
+  <li><strong>Login e sessão:</strong> usuário e nome da atendente logada e
+  o token de sessão (válido por cerca de 8 horas) ficam guardados apenas no
+  navegador daquele computador (<code>chrome.storage</code>). O botão
+  “Sair” apaga a sessão. As senhas existem somente como hash no servidor da
+  loja — nunca em texto claro, nunca dentro da extensão.</li>
+  <li><strong>Configurações:</strong> endereço do servidor da loja, chave da
+  extensão, link do catálogo e a preferência de assinar o texto copiado com
+  o nome da atendente ficam guardados apenas no navegador daquele
+  computador.</li>
+  <li><strong>Dados da loja:</strong> os dados de peças e de clientes
+  consultados vêm do sistema da loja (Informezz/Masc), através do servidor
+  próprio da loja. A extensão não guarda cópia desses dados: eles aparecem
+  só na tela, durante a consulta. As credenciais de acesso ao sistema da
+  loja ficam somente no servidor — nunca dentro da extensão.</li>
+  <li><strong>Monitor:</strong> o nome e o horário das conversas aguardando
+  resposta ficam só na memória da sessão do navegador e não são salvos em
+  disco nem enviados a nenhum servidor.</li>
+  <li><strong>Auditoria interna:</strong> o servidor da loja registra cada
+  consulta com o usuário que fez, o tipo de ação, a referência do produto e
+  a data/hora, para a loja saber quem consultou o quê. O telefone de
+  clientes nunca é registrado em texto claro nesses registros. Cada
+  simulação de desconto também é registrada (usuário, produto, preço
+  proposto e resultado) para a administradora revisar — sem custo e sem
+  dados pessoais.</li>
+</ul>
+
+<h2>4. Com quem os dados são compartilhados</h2>
+<p>Com ninguém. Os dados circulam apenas entre o navegador da atendente, o
+servidor próprio da loja e o sistema da loja (Informezz/Masc). Nenhum dado
+é enviado ao Google, à Meta/WhatsApp ou a qualquer outro terceiro pela
+extensão.</p>
+
+<h2>5. Segurança</h2>
+<p>O acesso ao servidor da loja exige duas coisas: a chave própria da
+extensão e o token de sessão da atendente logada. As credenciais do sistema
+da loja nunca saem do servidor. As senhas das atendentes são guardadas
+apenas como hash.</p>
+
+<h2>6. Direitos das clientes da loja</h2>
+<p>As informações de clientes exibidas no painel são as que a própria loja
+já possui no seu sistema, para atendimento. A cliente que quiser saber,
+corrigir ou pedir a exclusão dos seus dados pode falar com a loja pelos
+seus canais normais de atendimento.</p>
+
+<h2>7. Mudanças nesta política</h2>
+<p>Se a extensão passar a tratar algum dado novo (por exemplo, exibir a foto
+da peça ou usar outro sistema), esta política será atualizada e a nova
+versão da extensão passará pela revisão da Chrome Web Store.</p>
+
+<h2>8. Contato</h2>
+<p>Seja Madame — Assis Chateaubriand/PR.<br>
+Dúvidas sobre esta política: falar com a loja pelos seus canais de
+atendimento.</p>
+</body>
+</html>
